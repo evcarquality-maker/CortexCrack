@@ -22,3 +22,26 @@ CortexCrack adapts to how much you remember about your password.
    ```bash
    git clone https://github.com/YOUR_USERNAME/CortexCrack.git
    cd CortexCrack
+
+pip install -r requirements.txt
+
+💻 Usage
+Option A: CLI (Autonomous Mode)
+Run the engine directly from your command line (Windows CMD, Linux, or Colab).
+
+bash
+# Tier 3 (Autonomous) Example
+python cortex_cli.py --address "1A1zP1e..." --key "6PRVW..." --word "bella" --tier 3
+
+Option B: Web UI Mode (Streamlit)
+Run the graphical interface:
+
+bash
+streamlit run cortex_web.py
+☕ Support the Project
+If this tool helped you recover your assets or if you love the "Memory Decay" theory, consider supporting the development!
+
+Support Address: 1000335488807
+
+⚠️ Disclaimer
+This tool is strictly for educational purposes and recovering your own lost wallets. Do not use it on wallets you do not own. The author is not responsible for any misuse or illegal activity.
